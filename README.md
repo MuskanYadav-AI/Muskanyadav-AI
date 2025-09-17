@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi there 👋, I'm Muskan
 
-<!--
-**MuskanYadav-AI/Muskanyadav-AI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Aspiring Computer Science undergraduate  
+🐍 Currently learning **Python programming**  
+🤖 Exploring **Artificial Intelligence** through beginner projects  
+💡 Passionate about problem-solving and continuous learning  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔹 What I’m focusing on right now
+- Strengthening my Python skills  
+- Building beginner-level AI and programming projects  
+- Learning how to use GitHub to share my journey  
+
+---
+
+## 📌 Future Goals
+- Develop projects in AI & Data Science  
+- Explore algorithms, data structures, and software development  
+- Contribute to open-source projects  
+
+---## 📫 How to reach me
+- Email: yadavmanni20@gmail.com
+
+
+
+⭐️ Feel free to check out my repositories and follow my journey 🚀  
+
+
+
